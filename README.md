@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ![Banner](/assets/banner_new.png)
 
 <div align="center">
@@ -401,3 +402,6 @@ This repository is licensed under the [MIT License](./LICENSE). Feel free to use
 ## Thank You for the Support! 🙏
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Arindam200/awesome-ai-apps&type=Date)](https://www.star-history.com/#Arindam200/awesome-ai-apps&Date)
+=======
+# all-AI-app-at-ones
+>>>>>>> 18e9721969d9ce09f7cc40bbd58c8b65692203a3
